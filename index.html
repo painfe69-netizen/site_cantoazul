@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado Canto Azul - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="top-bar container">
+            <div class="logo">
+    <a href="index.html">
+        <img src="img/logo.png" alt="Logo Mercado Canto Azul" style="max-height: 70px; width: auto; display: block;">
+    </a>
+</div>
+            <div class="delivery-info"><strong>Entregar em:</strong><br><span class="light-text">Rua exemplo, 123...</span></div>
+            <div class="search-container">
+                <i class="ph ph-magnifying-glass search-icon"></i>
+                <input type="text" placeholder="Pesquise seus produtos aqui!">
+            </div>
+            <div class="user-actions">
+                <i class="ph ph-user icon"></i>
+                <div id="cart-icon-container" style="position: relative; cursor: pointer; display: flex; align-items: center;">
+                    <i class="ph ph-shopping-cart icon"></i>
+                    <span id="cart-badge" class="cart-badge">0</span>
+                </div>
+                <i class="ph ph-list icon"></i>
+            </div>
+        </div>
+        <nav class="categories-nav">
+            <ul class="container">
+                <li>Todas categorias</li>
+                <li>Ofertas do dia</li>
+                <li>Hortifruti</li>
+                <li>Limpeza</li>
+                <li>Bebidas</li>
+                <li>Açougue</li>
+                <li>Frios</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SEÇÃO DO BANNER LIMPA (SEM BORDA OU QUADRO EM VOLTA) -->
+    <div class="container" style="margin-top: 30px; margin-bottom: 30px;">
+        <img src="img/banner_carnes.jpg" alt="Promoção Imperdível de Carnes" style="width: 100%; height: auto; display: block; border-radius: 12px;">
+    </div>
+
+    <main class="main-content container">
+        <aside class="sidebar">
+            <div class="filter-box">
+                <h3>Filtrar por Categorias</h3>
+                <label><input type="checkbox"> Padaria</label>
+                <label><input type="checkbox"> Frios</label>
+                <label><input type="checkbox"> Laticínios</label>
+                <label><input type="checkbox"> Limpeza</label>
+            </div>
+            <div class="filter-box">
+                <h3>Faixa de preço</h3>
+                <input type="range" min="0" max="100" class="price-slider">
+            </div>
+            <div class="filter-box">
+                <h3>Marcas</h3>
+                <label><input type="checkbox"> RedBull</label>
+                <label><input type="checkbox"> Soya</label>
+                <label><input type="checkbox"> Pomar</label>
+            </div>
+        </aside>
+
+        <section class="products-area">
+            <div class="tabs">
+                <span class="tab active">Comprar novamente</span>
+                <span class="tab">Lista de compras</span>
+                <span class="tab">Cupons ativos</span>
+            </div>
+
+            <div class="product-grid">
+                
+                <div class="product-card">
+                    <a href="produto.html?id=polpa_maracuja" class="product-link">
+                        <div class="product-image" style="background-image: url('img/polpa_maracuja.png'); background-size: cover; background-position: center;"></div>
+                        <p class="product-name">POLPA DE MARACUJÁ</p>
+                    </a>
+                    <p class="product-price">R$ 16,99</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+                
+                <div class="product-card">
+                    <a href="produto.html?id=azeite" class="product-link">
+                        <div class="product-image" style="background-image: url('img/azeite.png'); background-size: cover; background-position: center;"></div>
+                        <p class="product-name">AZEITE GALO 500ml</p>
+                    </a>
+                    <p class="product-price">R$ 29,90</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+                
+                <div class="product-card">
+                    <a href="produto.html?id=linguica" class="product-link">
+                        <div class="product-image" style="background-image: url('img/linguica.png'); background-size: cover; background-position: center;"></div>
+                        <p class="product-name">LINGUIÇA CALABRESA</p>
+                    </a>
+                    <p class="product-price">R$ 15,90</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+                
+                <div class="product-card">
+                    <a href="produto.html?id=redbull" class="product-link">
+                        <div class="product-image" style="background-image: url('img/redbull.png'); background-size: cover; background-position: center;"></div>
+                        <p class="product-name">RED BULL 250ml</p>
+                    </a>
+                    <p class="product-price">R$ 8,99</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+                
+                <div class="product-card">
+                    <a href="produto.html?id=arroz" class="product-link">
+                        <div class="product-image" style="background-image: url('img/arroz.png'); background-size: cover; background-position: center;"></div>
+                        <p class="product-name">ARROZ TIO JOÃO</p>
+                    </a>
+                    <p class="product-price">R$ 5,99</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+                
+                <div class="product-card">
+                    <a href="produto.html?id=cerveja" class="product-link">
+                        <div class="product-image" style="background-image: url('img/corona.png'); background-size: cover; background-position: center;"></div>
+                        <p class="product-name">CERVEJA CORONA 330ML</p>
+                    </a>
+                    <p class="product-price">R$ 6,79</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+                
+                <div class="product-card">
+                    <a href="produto.html?id=cafe" class="product-link">
+                        <div class="product-image" style="background-image: url('img/cafe.png'); background-size: cover; background-position: center;"></div>
+                        <p class="product-name">CAFÉ SANTA CLARA 250G</p>
+                    </a>
+                    <p class="product-price">R$ 14,90</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+                
+                <div class="product-card">
+                    <a href="produto.html?id=sorvete" class="product-link">
+                        <div class="product-image" style="background-image: url('img/sorvete.png'); background-size: cover; background-position: center;"></div>
+                        <p class="product-name">SORVETE NAPOLITANO 1,5L</p>
+                    </a>
+                    <p class="product-price">R$ 22,99</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-columns">
+            <div>
+                <h4>Sobre nós</h4>
+                <p>Quem somos</p>
+                <p>Localização</p>
+            </div>
+            <div>
+                <h4>Redes sociais</h4>
+                <div style="display: flex; gap: 15px; margin-top: 10px;">
+                    <a href="#" style="color: white; text-decoration: none;"><i class="ph ph-instagram-logo" style="font-size: 32px;"></i></a>
+                    <a href="#" style="color: white; text-decoration: none;"><i class="ph ph-facebook-logo" style="font-size: 32px;"></i></a>
+                    <a href="#" style="color: white; text-decoration: none;"><i class="ph ph-whatsapp-logo" style="font-size: 32px;"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4>Cadastro</h4>
+                <p>Criar conta</p>
+                <p>Fazer login</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

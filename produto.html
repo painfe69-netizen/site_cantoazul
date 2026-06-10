@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Produto - Mercado Canto Azul</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/produto.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="top-bar container">
+            <div class="logo">
+    <a href="index.html">
+        <img src="img/logo.png" alt="Logo Mercado Canto Azul" style="max-height: 70px; width: auto; display: block;">
+    </a>
+</div>
+            <div class="delivery-info"><strong>Entregar em:</strong><br><span class="light-text">Rua exemplo, 123...</span></div>
+            <div class="search-container">
+                <i class="ph ph-magnifying-glass search-icon"></i>
+                <input type="text" placeholder="Pesquise seus produtos aqui!">
+            </div>
+            <div class="user-actions">
+                <i class="ph ph-user icon"></i>
+                <div id="cart-icon-container" style="position: relative; cursor: pointer; display: flex; align-items: center;">
+                    <i class="ph ph-shopping-cart icon"></i>
+                    <span id="cart-badge" class="cart-badge">0</span>
+                </div>
+                <i class="ph ph-list icon"></i>
+            </div>
+        </div>
+        <nav class="categories-nav">
+            <ul class="container" style="justify-content: flex-start; gap: 30px;">
+                <li><a href="javascript:history.back()" class="nav-link" style="display: flex; align-items: center; gap: 8px;"><i class="ph ph-arrow-left" style="font-size: 20px;"></i> Voltar</a></li>
+                <li>Todas categorias</li>
+                <li>Ofertas do dia</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="product-page container">
+        <section class="product-highlight">
+            <div class="large-image-box"></div>
+            
+            <div class="product-info">
+                <h1>CARREGANDO...</h1>
+                <div class="rating">
+                    <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star-half"></i>
+                    <span>(4.0/5.0)</span>
+                </div>
+                <div class="price-section">
+                    <p class="large-price">R$ 0,00</p>
+                </div>
+                <div class="purchase-actions">
+                    <button class="btn-add-large add-btn" style="display: flex; align-items: center; justify-content: center; gap: 10px;">
+                        <i class="ph ph-shopping-cart" style="font-size: 24px;"></i> Adicionar ao carrinho
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-products" style="margin-top: 60px;">
+            <h2 style="color: #5a7b94; margin-bottom: 20px;">Produtos Relacionados</h2>
+            <div class="product-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="product-card related-card">
+                    <div class="product-image" style="background-image: url('img/polpa_morango.png'); background-size: cover; background-position: center;"></div>
+                    <p class="product-name">POLPA DE MORANGO</p>
+                    <p class="product-price">R$ 11,99</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+                <div class="product-card related-card">
+                    <div class="product-image" style="background-image: url('img/polpa_caja.png'); background-size: cover; background-position: center;"></div>
+                    <p class="product-name">POLPA DE CAJÁ</p>
+                    <p class="product-price">R$ 12,65</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+                <div class="product-card related-card">
+                    <div class="product-image" style="background-image: url('img/polpa_tamarindo.png'); background-size: cover; background-position: center;"></div>
+                    <p class="product-name">POLPA DE TAMARINDO</p>
+                    <p class="product-price">R$ 8,29</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+                <div class="product-card related-card">
+                    <div class="product-image" style="background-image: url('img/polpa_goiaba.png'); background-size: cover; background-position: center;"></div>
+                    <p class="product-name">POLPA DE GOIABA</p>
+                    <p class="product-price">R$ 9,50</p>
+                    <button class="add-btn"><i class="ph ph-shopping-cart" style="font-size: 18px;"></i> Adicionar</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-columns">
+            <div><h4>Sobre nós</h4><p>Quem somos</p><p>Localização</p></div>
+            <div>
+                <h4>Redes sociais</h4>
+                <div style="display: flex; gap: 15px; margin-top: 10px;">
+                    <a href="#" style="color: white; text-decoration: none;"><i class="ph ph-instagram-logo" style="font-size: 32px;"></i></a>
+                    <a href="#" style="color: white; text-decoration: none;"><i class="ph ph-facebook-logo" style="font-size: 32px;"></i></a>
+                    <a href="#" style="color: white; text-decoration: none;"><i class="ph ph-whatsapp-logo" style="font-size: 32px;"></i></a>
+                </div>
+            </div>
+            <div><h4>Dúvidas</h4><p>Fale Conosco</p></div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

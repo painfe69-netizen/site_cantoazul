@@ -1,0 +1,175 @@
+.cart-page-wrapper { 
+    margin-top: 40px; 
+    margin-bottom: 80px; 
+}
+
+/* BARRA DE PROGRESSO DE ENCAIXES PERFEITOS ARREDONDADOS (PILULA) */
+.checkout-steps { 
+    display: flex; 
+    justify-content: center; 
+    margin-bottom: 50px; 
+}
+
+.step { 
+    border-radius: 50px; 
+    font-weight: bold; 
+    font-size: 22px; 
+    position: relative; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    box-shadow: 3px 0px 8px rgba(0,0,0,0.15); 
+}
+
+.step-active { 
+    background-color: #5a7b94; 
+    color: white; 
+    z-index: 3; 
+    padding: 18px 60px; 
+}
+
+.step-light { 
+    background-color: #a8c2d6; 
+    color: #5a7b94; 
+    z-index: 2; 
+    margin-left: -40px; 
+    padding: 18px 60px 18px 100px; 
+}
+
+.step-dark { 
+    background-color: #6b8a9e; 
+    color: #c5d6e4; 
+    z-index: 1; 
+    margin-left: -40px; 
+    padding: 18px 60px 18px 100px; 
+}
+
+.cart-content-layout { 
+    display: flex; 
+    gap: 40px; 
+    align-items: flex-start; 
+}
+
+.cart-table-section { 
+    flex: 1; 
+}
+
+.cart-table { 
+    width: 100%; 
+    border-collapse: separate; 
+    border-spacing: 0 15px; 
+}
+
+.cart-table th { 
+    color: #5a7b94; 
+    padding: 10px 20px; 
+    text-align: center; 
+    font-size: 18px; 
+    font-weight: bold; 
+}
+
+.cart-table th:first-child { 
+    text-align: left; 
+}
+
+.cart-table tr.item-row { 
+    background-color: #ffffff; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03); 
+    border-radius: 10px; 
+}
+
+.cart-table td { 
+    padding: 15px 20px; 
+    text-align: center; 
+    font-weight: bold; 
+    color: #5a7b94; 
+    font-size: 16px; 
+    vertical-align: middle; 
+}
+
+.product-cell { 
+    text-align: left !important; 
+    display: flex; 
+    align-items: center; 
+    gap: 15px; 
+}
+
+.cart-item-img { 
+    width: 60px; 
+    height: 60px; 
+    background-color: #e5edf4; 
+    border-radius: 8px; 
+}
+
+.qty-controls { 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 10px; 
+}
+
+.qty-btn-small { 
+    background-color: #e5edf4; 
+    border: none; 
+    color: #5a7b94; 
+    width: 25px; 
+    height: 25px; 
+    border-radius: 4px; 
+    font-weight: bold; 
+    cursor: pointer; 
+}
+
+.cart-summary-box { 
+    background-color: #a8c2d6; 
+    border-radius: 15px; 
+    padding: 30px; 
+    width: 350px; 
+    color: #5a7b94; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+}
+
+.cart-summary-box h3 { 
+    text-align: center; 
+    margin-bottom: 25px; 
+    font-size: 24px; 
+}
+
+.summary-line { 
+    display: flex; 
+    justify-content: space-between; 
+    margin-bottom: 15px; 
+    font-size: 16px; 
+}
+
+.summary-line strong { 
+    color: #333; 
+}
+
+.summary-total { 
+    display: flex; 
+    justify-content: space-between; 
+    font-size: 22px; 
+    font-weight: bold; 
+    color: #ffffff; 
+    margin-top: 30px; 
+    padding-top: 20px; 
+    border-top: 2px solid #ffffff; 
+}
+
+.btn-finalizar { 
+    width: 100%; 
+    background-color: #5a7b94; 
+    color: white; 
+    border: none; 
+    padding: 15px; 
+    border-radius: 8px; 
+    font-size: 18px; 
+    font-weight: bold; 
+    margin-top: 30px; 
+    cursor: pointer; 
+    transition: background-color 0.2s; 
+}
+
+.btn-finalizar:hover { 
+    background-color: #466378; 
+}

@@ -1,0 +1,120 @@
+.identificacao-wrapper { 
+    display: flex; 
+    gap: 40px; 
+    justify-content: center; 
+    margin-bottom: 20px; 
+}
+
+.form-card { 
+    background-color: #a8c2d6; 
+    padding: 40px; 
+    border-radius: 12px; 
+    flex: 1; 
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.1); 
+}
+
+.form-card h2 { 
+    color: #5a7b94; 
+    margin-bottom: 25px; 
+    font-size: 26px; 
+}
+
+.form-group { 
+    margin-bottom: 20px; 
+}
+
+.form-group label { 
+    display: block; 
+    color: #5a7b94; 
+    font-weight: 700; 
+    margin-bottom: 8px; 
+    font-size: 16px; 
+}
+
+.form-group input { 
+    width: 100%; 
+    padding: 12px 15px; 
+    border: 2px solid #e5edf4; 
+    border-radius: 6px; 
+    font-size: 16px; 
+    outline: none; 
+    color: #5a7b94; 
+    background-color: #ffffff; 
+    transition: border-color 0.2s ease; 
+}
+
+.form-group input::placeholder { 
+    color: #a8c2d6; 
+}
+
+.form-group input:focus { 
+    border-color: #5a7b94; 
+}
+
+.half-width { 
+    width: 60%; 
+}
+
+.form-row { 
+    display: flex; 
+    gap: 20px; 
+}
+
+.action-container { 
+    display: flex; 
+    justify-content: flex-end; 
+}
+
+.btn-cadastrar { 
+    background-color: #5a7b94; 
+    color: white; 
+    padding: 15px 40px; 
+    font-size: 22px; 
+    font-weight: 700; 
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.15); 
+    transition: background-color 0.2s; 
+}
+
+.btn-cadastrar:hover { 
+    background-color: #466378; 
+}
+
+/* QUADRO RESUMO DO PROJETO FIGMA (PAGAMENTO) */
+.summary-line-pagamento {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: #5a7b94;
+}
+
+.summary-line-pagamento strong {
+    color: #000;
+}
+
+.summary-divider {
+    height: 2px;
+    background-color: #ffffff;
+    margin: 20px 0;
+}
+
+.summary-total-pagamento {
+    display: flex;
+    justify-content: space-between;
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 40px;
+}
+
+.summary-total-pagamento strong {
+    color: #000;
+}
+
+.summary-card .btn-cadastrar {
+    width: auto;
+    padding: 15px 50px;
+}
